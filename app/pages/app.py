@@ -54,7 +54,7 @@ def main_page():
             </div>
         """, unsafe_allow_html=True)
     
-    # Información adicional
+    # Footer
     st.markdown("""
         <div style='margin-top: 40px; text-align: center; color: #666;'>
             <p>Based on NASA's Kepler Space Telescope data and machine learning models</p>
